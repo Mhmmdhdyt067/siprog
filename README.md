@@ -1,8 +1,54 @@
 # SI-PROG
 
-Sistem informasi praktikum mata kuliah Algoritma Pemrograman. Satu tempat untuk presensi QR, pre-test, tugas mingguan, penilaian, dan transparansi nilai.
+### Sistem Informasi Praktikum Algoritma Pemrograman
 
-Aplikasi punya tiga peran: mahasiswa, asisten, admin. Halaman `/` adalah portal publik berisi jadwal dan pengumuman kelas. Fitur lain baru terbuka setelah login.
+**Satu platform untuk mengelola seluruh aktivitas praktikum Algoritma Pemrograman secara terintegrasi, transparan, dan efisien.**
+
+SI-PROG merupakan aplikasi berbasis web yang dirancang untuk menyederhanakan pengelolaan praktikum, mulai dari presensi menggunakan QR Code, pelaksanaan pre-test, pengumpulan tugas mingguan, hingga penilaian dan pemantauan perkembangan mahasiswa.
+
+Dengan menghubungkan mahasiswa, asisten praktikum, dan admin dalam satu sistem, SI-PROG menghadirkan pengalaman praktikum yang lebih terstruktur, mudah diakses, dan transparan.
+
+<p align="center">
+  <a href="https://siprog.indonesiaemas45.id/">
+    <strong>🚀 KUNJUNGI SI-PROG</strong>
+  </a>
+  <br>
+  <sub>Jelajahi portal informasi dan sistem praktikum secara langsung.</sub>
+</p>
+
+---
+
+### ✨ Apa yang Bisa Dilakukan dengan SI-PROG?
+
+| Fitur | Deskripsi |
+|---|---|
+| 📷 **QR Attendance** | Presensi praktikum melalui pemindaian QR Code yang diperbarui secara otomatis. |
+| 📝 **Pre-Test Online** | Evaluasi pemahaman mahasiswa melalui soal esai dan potongan kode dengan batas waktu 15 menit. |
+| 📂 **Assignment Center** | Unduh soal, unggah jawaban PDF, dan pantau status pengumpulan tugas. |
+| 📊 **Grade Transparency** | Pantau skor pre-test, tugas, nilai tambahan, catatan asisten, dan status kelulusan. |
+| 📢 **Class Announcements** | Dapatkan informasi, pengumuman, dan feedback terkait kegiatan praktikum. |
+| 📈 **Practicum Monitoring** | Pantau aktivitas, kehadiran, pengerjaan evaluasi, dan perkembangan mahasiswa. |
+
+### 👥 Terintegrasi dalam Tiga Peran
+
+- **Mahasiswa** — Mengakses materi praktikum, melakukan presensi, mengerjakan pre-test, mengumpulkan tugas, dan memantau nilai.
+- **Asisten** — Mengelola sesi praktikum, presensi, evaluasi, penilaian, serta pengumuman kelas.
+- **Admin** — Mengelola data master, memantau seluruh sesi praktikum, dan mengekspor laporan nilai.
+
+### 🧭 Navigasi Dokumentasi
+
+- [Fitur Lengkap](#fitur)
+- [Teknologi yang Digunakan](#teknologi)
+- [Tim Pengembang](#tim-kelompok-6-ilmu-komputer-b)
+- [Panduan Instalasi](#instalasi)
+- [Pengujian Aplikasi](#pengujian)
+- [Panduan Deploy](#deploy)
+
+---
+
+**SI-PROG — Praktikum Lebih Terstruktur, Penilaian Lebih Transparan.**
+
+🌐 **Website:** [https://siprog.indonesiaemas45.id/](https://siprog.indonesiaemas45.id/)
 
 ## Fitur
 
